@@ -1,13 +1,38 @@
-<ion-header [translucent]="true">
+<ion-header>
   <ion-toolbar>
-    <ion-title>Login holaaa</ion-title>
+    <ion-title>Login</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Login hoolaaa</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content class="ion-padding">
+
+  <ion-item>
+    <ion-input
+      label="Usuario"
+      labelPlacement="stacked"
+      placeholder="Ingrese usuario"
+      [(ngModel)]="usuario">
+    </ion-input>
+  </ion-item>
+
+  <br>
+
+  <ion-item>
+    <ion-input
+      type="password"
+      label="Contraseña"
+      labelPlacement="stacked"
+      placeholder="****"
+      [(ngModel)]="password">
+    </ion-input>
+  </ion-item>
+
+  <br>
+
+  <ion-button
+    expand="block"
+    (click)="ingresar()">
+    Ingresar
+  </ion-button>
+
 </ion-content>
